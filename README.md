@@ -6,4 +6,4 @@ Connect the Telo iPhone app to Claude to query the wellness data you have synced
 
 Install the plugin and choose Connect for the Telo connector. On your iPhone, open Telo, then Settings → AI Assistant Access, and generate a pairing code. Enter the code on the Telo authorization page and allow access. You can revoke access in Telo.
 
-[Setup guide](https://telo.blynkai.app/#plugin) · [Privacy policy](https://blynkai.app/telo/privacy)
+[Setup guide](https://telo.blynkai.app/#plugin) · [Privacy policy](https://telo.blynkai.app/mcp/privacy/)

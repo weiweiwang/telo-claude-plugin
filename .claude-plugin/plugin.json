@@ -10,5 +10,5 @@
   "homepage": "https://telo.blynkai.app/",
   "displayName": "Telo for Apple Health",
   "icon": "./assets/telo-icon.png",
-  "privacyPolicyUrl": "https://blynkai.app/telo/privacy"
+  "privacyPolicyUrl": "https://telo.blynkai.app/mcp/privacy/"
 }
