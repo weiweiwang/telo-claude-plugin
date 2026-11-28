@@ -1,7 +1,7 @@
 {
   "name": "telo-ai-health-coach",
-  "version": "1.0.2",
-  "description": "AI Health Coach. Connect the Telo iPhone app to review your synced sleep, heart rate, activity, readiness scores, and health log. Compare trends or look up past workouts. Access is read-only and intended for general wellness.\n\nTry asking\n• How has my sleep changed over the past two weeks?\n• Show my readiness and recovery scores for the past seven days.\n• What workouts did I log this week?",
+  "version": "1.0.3",
+  "description": "Connect the Telo iPhone app to review your synced sleep, heart rate, activity, readiness scores, and health log. Compare trends, look up past workouts, or ask Claude to add an entry to your health log. Telo is intended for general wellness.\n\nTry asking\n• How has my sleep changed over the past two weeks?\n• What workouts did I log this week?\n• Log that I felt fatigued today at 3 p.m.",
   "author": {
     "name": "Alexander Carter",
     "email": "support@blynkai.app",
@@ -10,5 +10,5 @@
   "homepage": "https://telo.blynkai.app/",
   "displayName": "Telo for Apple Health",
   "icon": "./assets/telo-icon.png",
-  "privacyPolicyUrl": "https://telo.blynkai.app/mcp/privacy/"
+  "privacyPolicyUrl": "https://telo.blynkai.app/privacy/"
 }
