@@ -1,6 +1,6 @@
 {
   "name": "telo-ai-health-coach",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Connect Telo for iPhone to Claude to review recorded workout and sleep sessions and compare daily wellness scores. Ask Claude to save a run to your Telo log with its start time, duration, and distance. Telo is intended for general wellness tracking.\n\nTry asking\n• What workouts did I log this week?\n• Show my most recent recorded sleep session.\n• Save a 30-minute, 5 km run to Telo for today at 7 a.m.",
   "author": {
     "name": "Alexander Carter",
