@@ -1,7 +1,7 @@
 {
   "name": "telo-ai-health-coach",
-  "version": "1.0.3",
-  "description": "Connect the Telo iPhone app to review your synced sleep, heart rate, activity, readiness scores, and health log. Compare trends, look up past workouts, or ask Claude to add an entry to your health log. Telo is intended for general wellness.\n\nTry asking\n• How has my sleep changed over the past two weeks?\n• What workouts did I log this week?\n• Log that I felt fatigued today at 3 p.m.",
+  "version": "1.0.4",
+  "description": "Connect Telo for iPhone to Claude to review recorded workout and sleep sessions and compare daily wellness scores. Ask Claude to save a run to your Telo log with its start time, duration, and distance. Telo is intended for general wellness tracking.\n\nTry asking\n• What workouts did I log this week?\n• Show my most recent recorded sleep session.\n• Save a 30-minute, 5 km run to Telo for today at 7 a.m.",
   "author": {
     "name": "Alexander Carter",
     "email": "support@blynkai.app",
@@ -9,6 +9,7 @@
   },
   "homepage": "https://telo.blynkai.app/",
   "displayName": "Telo for Apple Health",
-  "icon": "./assets/telo-icon.png",
-  "privacyPolicyUrl": "https://telo.blynkai.app/privacy/"
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://telo.blynkai.app/privacy/",
+  "supportUrl": "https://telo.blynkai.app/"
 }
