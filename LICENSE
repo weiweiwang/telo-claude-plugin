@@ -1,6 +1,6 @@
-The MIT License below applies to .claude-plugin/plugin.json, .mcp.json,
-and README.md. The Telo name, trademarks, and logo (assets/telo-icon.png)
-are excluded and all rights in them are reserved.
+The MIT License below applies to the plugin manifest, the connector
+configuration, and the accompanying documentation. The Telo name, trademarks,
+and logo are excluded from this license. All rights in them are reserved.
 
 MIT License
 
