@@ -1,6 +1,6 @@
 # Telo for Claude
 
-Connect Telo for iPhone to Claude to look up recorded workouts and sleep sessions, compare daily wellness scores, and save a run to your Telo log. Telo is for general wellness tracking.
+Connect Telo for iPhone to Claude to explore your health data, review sleep and workouts, and compare daily wellness scores. You can also ask Claude to add entries to your Telo health log or delete a specific entry after you confirm it.
 
 ## Try it in Claude
 
